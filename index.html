@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Bhimashankar Neereti, BSc.IT student interested in web development, programming and databases.">
+    <meta name="theme-color" content="#000b27">
+    <title>Bhimashankar Neereti | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<header id="header">
+    <nav class="navbar">
+        <a href="#home" class="logo">MyPortfolio</a>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark and light theme">🌙</button>
+            <button class="menu-toggle icon-btn" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+        </div>
+    </nav>
+</header>
+
+<main>
+<!-- Home -->
+<section id="home" class="home">
+    <div class="home-content">
+        <h3>Hello, I'm</h3>
+        <h1>Bhimashankar Neereti</h1>
+        <h2>I am a <span id="typed-text"></span><span class="cursor">|</span></h2>
+        <p>
+            I am passionate about technology, programming
+            and web development. Welcome to my portfolio!
+        </p>
+        <div class="home-buttons">
+            <a href="#projects" class="btn">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about" class="section reveal">
+    <h2 class="heading">About Me</h2>
+
+    <div class="about-content">
+        <img src="bhimaimage .jpeg" alt="Portrait of Bhimashankar Neereti" width="200" height="200">
+
+        <div>
+            <h3>Who Am I?</h3>
+            <p>
+                I am a BSc.IT student interested in web development,
+                programming and databases. I enjoy learning new skills
+                and building practical projects.
+            </p>
+            <ul class="about-facts">
+                <li><strong>Education:</strong> BSc.IT</li>
+                <li><strong>Interests:</strong> Web development, SQL, C++</li>
+                <li><strong>Goal:</strong> Become a full-stack developer</li>
+                <li><strong> Linked in </strong><a href="www.linkedin.com/in/bhimashankar-neereti-610903437"> Click here </a></li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="section reveal">
+    <h2 class="heading">My Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill-item">
+            <div class="skill-top"><span>HTML</span><span class="percent">0%</span></div>
+            <div class="skill-bar" data-percent="90"><span class="progress"></span></div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-top"><span>CSS</span><span class="percent">0%</span></div>
+            <div class="skill-bar" data-percent="80"><span class="progress"></span></div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-top"><span>JavaScript</span><span class="percent">0%</span></div>
+            <div class="skill-bar" data-percent="65"><span class="progress"></span></div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-top"><span>C++</span><span class="percent">0%</span></div>
+            <div class="skill-bar" data-percent="70"><span class="progress"></span></div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-top"><span>SQL</span><span class="percent">0%</span></div>
+            <div class="skill-bar" data-percent="80"><span class="progress"></span></div>
+        </div>
+        <div class="skill-item">
+            <div class="skill-top"><span>DBMS</span><span class="percent">0%</span></div>
+            <div class="skill-bar" data-percent="75"><span class="progress"></span></div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section reveal">
+    <h2 class="heading">My Projects</h2>
+
+    <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="database">Database</button>
+    </div>
+
+    <div class="project-container">
+
+        <article class="project-card" data-category="web">
+            <div class="project-img">
+                <img src="loan.webp" alt="Loan Management System screenshot" loading="lazy">
+            </div>
+            <div class="project-body">
+                <h3>Loan Management System</h3>
+                <p>A website designed to manage loan applications, customer details and loan information.</p>
+                <span class="tags">HTML, CSS, C++</span>
+                <div class="project-links">
+                    <a href="#" target="_blank" rel="noopener">Live Demo</a>
+                    <a href="#" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card" data-category="database">
+            <div class="project-img">
+                <img src="bank.jpg" alt="Bank Management System screenshot" loading="lazy">
+            </div>
+            <div class="project-body">
+                <h3>Bank Management System</h3>
+                <p>A database project used to manage customers, bank accounts, branches and loans.</p>
+                <span class="tags">SQL, DBMS</span>
+                <div class="project-links">
+                    <a href="#" target="_blank" rel="noopener">Live Demo</a>
+                    <a href="#" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card" data-category="web">
+            <div class="project-img">
+                <img src="Images/project3.jpg" alt="Personal portfolio screenshot" loading="lazy">
+            </div>
+            <div class="project-body">
+                <h3>Personal Portfolio</h3>
+                <p>A responsive personal website to showcase my skills, projects and professional profile.</p>
+                <span class="tags">HTML, CSS, JavaScript</span>
+                <div class="project-links">
+                    <a href="#" target="_blank" rel="noopener">Live Demo</a>
+                    <a href="#" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- Resume -->
+<section id="resume" class="section reveal">
+    <h2 class="heading">My Resume</h2>
+    <p>You can download my resume using the button below.</p>
+
+    <a href="Images/Bhimashankar_Neereti_Resume_Final.pdf" download class="btn">
+        ⬇ Download Resume
+    </a>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section reveal">
+    <h2 class="heading">Contact Me</h2>
+
+    <form id="contact-form" novalidate>
+        <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" autocomplete="name" required>
+            <small class="error-message" id="name-error"></small>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your Email" autocomplete="email" required>
+            <small class="error-message" id="email-error"></small>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+            <small class="error-message" id="message-error"></small>
+        </div>
+
+        <button type="submit" class="btn">Send Message</button>
+
+        <p id="form-message" role="status" aria-live="polite"></p>
+    </form>
+</section>
+</main>
+
+<!-- Footer -->
+<footer>
+    <p>© <span id="year">2026</span> Bhimashankar Neereti | All Rights Reserved</p>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
